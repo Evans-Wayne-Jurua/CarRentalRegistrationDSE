@@ -1,0 +1,84 @@
+﻿<Page
+    x:Class="CarRentalRregistration.MainPage"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:local="using:CarRentalRregistration"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d"
+    Background="{ThemeResource ApplicationPageBackgroundThemeBrush}">
+
+    <Grid Padding="20">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*" />
+            
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+
+        <!-- Left side of the colmn -->
+        <StackPanel Grid.Column="0" Spacing="15" Margin="20">
+            <TextBlock Text="CAR RENTAL REGISTRATION"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+            <!-- Customer Details -->
+            <TextBlock Text="Customer Details" FontWeight="SemiBold"/>
+
+            <TextBlock Text="Full Name"/>
+            <TextBox x:ConnectionId='9' x:Name="FullNameBox"/>
+
+            <TextBlock Text="Phone Number"/>
+            <TextBox x:ConnectionId='10' x:Name="PhoneNumberBox"/>
+
+            <TextBlock Text="Email"/>
+            <TextBox x:ConnectionId='11' x:Name="EmailBox"/>
+
+            <TextBlock Text="Address"/>
+            <TextBox x:ConnectionId='12' x:Name="AddressBox"/>
+            <TextBlock Text="Driver License Number"/>
+            <TextBox x:ConnectionId='13' x:Name="LicenseBox"/>
+            
+            
+            <!-- Car Details -->
+            <TextBlock Text="Car Details" FontWeight="SemiBold"/>
+            <TextBlock Text="Car Model"/>
+            <TextBox x:ConnectionId='14' x:Name="CarModelBox"/>
+            
+            <TextBlock Text="Plate Number"/>
+            <TextBox x:ConnectionId='15' x:Name="PlateNumberBox"/>
+            
+            <TextBlock Text="Number of Rental Days"/>
+            <TextBox x:ConnectionId='16' x:Name="RentalDaysBox"/>
+            
+            <TextBlock Text="Price Per Day"/>
+            <TextBox x:ConnectionId='17' x:Name="PricePerDayBox"/>
+            
+        </StackPanel>
+
+        <!-- Right side of the column -->
+        <StackPanel Grid.Column="1" Spacing="15" Margin="20">
+            <!-- Payment Details -->
+            <TextBlock Text="Pyament Details" FontWeight="SemiBold"/>
+            <TextBlock Text="Payment Method"/>
+            <TextBox x:ConnectionId='2' x:Name="PaymentMethodBox"/>
+            <TextBlock Text="Amount Paid"/>
+            <TextBox x:ConnectionId='3' x:Name="AmountBox"/>
+            <TextBlock Text="Receipt Number"/>
+            <TextBox x:ConnectionId='4' x:Name="ReceiptBox"/>
+            
+            <!-- Notes -->
+            <TextBlock Text="Additional Details" FontWeight="SemiBold"/>
+            <TextBlock Text="Notes"/>
+            <TextBox x:ConnectionId='5' x:Name="NotesBox" Height="50" TextWrapping="Wrap"/>
+            <!-- Summary -->
+            <TextBox x:ConnectionId='6' x:Name="SummaryBox" PlaceholderText="Summary will appear here...." TextWrapping="Wrap" AcceptsReturn="True" Height="80"/>
+            <!-- Buttons -->
+            <Button x:ConnectionId='7' Content="Submit Rental" Foreground="White" Background="DarkBlue" FontWeight="Light"                           />
+            <Button x:ConnectionId='8' Content="Clear Form" Foreground="white" Background="DarkRed" FontWeight="Light"                        />
+        </StackPanel>
+
+
+
+    </Grid>
+</Page>
+
